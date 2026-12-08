@@ -29,15 +29,20 @@ ABOUT = [
     ("os", "Windows 11 · CachyOS · debloated Android"),
 ]
 # "source" is where stars come from (owner/repo); "role" adds a tag on the card
+# Cards go left to right, two per row, in this order
 PROJECTS = [
-    {"name": "Argus", "source": "Ray-lea/Argus", "role": "contributor", "lang": "Rust",
-     "desc": "Fast, modern task manager for Windows, built with Rust and GPUI."},
     {"name": "digital-bypass", "lang": "Rust",
      "desc": "Censorship-bypass multitool for Windows: zapret2, proxy, Xray, Tor, MCP."},
+    {"name": "smoky", "lang": "Rust",
+     "desc": "Open-source on-demand antivirus for Windows: YARA, ClamAV, IR triage, MITRE."},
+    {"name": "Argus", "source": "Ray-lea/Argus", "role": "contributor", "lang": "Rust",
+     "desc": "Fast, modern task manager for Windows, built with Rust and GPUI."},
     {"name": "OYO", "lang": "JavaScript",
      "desc": "Performance-focused YouTube userscript: less clutter, less CPU, full control."},
     {"name": "SSHagement", "lang": "Svelte",
      "desc": "Offline-first SSH client for Windows. No cloud, no accounts, no telemetry."},
+    {"name": "outzoom", "lang": "TypeScript",
+     "desc": "Zoom images and videos with Shift + scroll. Firefox & Chrome extension."},
 ]
 LANG_EXCLUDE = {"HTML", "CSS", "Batchfile", "Inno Setup", "NSIS"}
 
@@ -136,7 +141,7 @@ def demo():
         "langs": {"Python": 420000, "Rust": 310000, "PowerShell": 150000, "C++": 90000,
                   "TypeScript": 60000, "Svelte": 40000, "JavaScript": 20000},
         "days": days,
-        "projects": [{"stargazerCount": s} for s in (1200, 12, 2, 1)],
+        "projects": [{"stargazerCount": s} for s in (7, 0, 8500, 13, 2, 1)],
     }
 
 
