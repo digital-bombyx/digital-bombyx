@@ -34,7 +34,7 @@ PROJECTS = [
     {"name": "digital-bypass", "lang": "Rust",
      "desc": "Censorship-bypass multitool for Windows: zapret2, proxy, Xray, Tor, MCP."},
     {"name": "smoky", "lang": "Rust",
-     "desc": "Open-source on-demand antivirus for Windows: YARA, ClamAV, IR triage, MITRE."},
+     "desc": "Open-source on-demand antivirus for Windows: YARA, ClamAV, IR triage, Sigma, MITRE."},
     {"name": "Argus", "source": "Ray-lea/Argus", "role": "contributor", "lang": "Rust",
      "desc": "Fast, modern task manager for Windows, built with Rust and GPUI."},
     {"name": "OYO", "lang": "JavaScript",
