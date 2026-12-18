@@ -39,6 +39,10 @@ PROJECTS = [
      "desc": "Fast, modern task manager for Windows, built with Rust and GPUI."},
     {"name": "OYO", "lang": "JavaScript",
      "desc": "Performance-focused YouTube userscript: less clutter, less CPU, full control."},
+    {"name": "tailbone", "lang": "JavaScript",
+     "desc": "JavaScript deobfuscator CLI: string arrays, webpack unpacking, LLM renaming."},
+    {"name": "outzoom", "lang": "TypeScript",
+     "desc": "Zoom and drag images, videos, SVG and canvas with Shift + scroll. Firefox & Chrome."},
 ]
 LANG_EXCLUDE = {"HTML", "CSS", "Batchfile", "Inno Setup", "NSIS"}
 

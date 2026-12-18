@@ -7,6 +7,8 @@
   <a href="https://github.com/digital-bombyx/smoky"><img src="https://img.shields.io/badge/smoky-1F2317?style=flat-square&logo=rust&logoColor=9DB07F" alt="smoky" /></a>
   <a href="https://github.com/digital-bombyx/Argus"><img src="https://img.shields.io/badge/Argus-1F2317?style=flat-square&logo=rust&logoColor=D9A25B" alt="Argus" /></a>
   <a href="https://github.com/digital-bombyx/OYO"><img src="https://img.shields.io/badge/OYO-1F2317?style=flat-square&logo=youtube&logoColor=9DB07F" alt="OYO" /></a>
+  <a href="https://github.com/digital-bombyx/tailbone"><img src="https://img.shields.io/badge/tailbone-1F2317?style=flat-square&logo=javascript&logoColor=D9A25B" alt="tailbone" /></a>
+  <a href="https://github.com/digital-bombyx/outzoom"><img src="https://img.shields.io/badge/outzoom-1F2317?style=flat-square&logo=typescript&logoColor=9DB07F" alt="outzoom" /></a>
 </p>
 
 <p align="center">
