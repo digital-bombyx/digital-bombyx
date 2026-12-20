@@ -41,8 +41,8 @@ PROJECTS = [
      "desc": "JavaScript deobfuscator CLI: string arrays, webpack unpacking, LLM renaming."},
     {"name": "OYO", "lang": "JavaScript",
      "desc": "Performance-focused YouTube userscript: less clutter, less CPU, full control."},
-    {"name": "outzoom", "lang": "TypeScript",
-     "desc": "Zoom and drag images, videos, SVG and canvas with Shift + scroll. Firefox & Chrome."},
+    {"name": "ponkey", "lang": "Python",
+     "desc": "Fetch & decrypt config.bin from ZTE RT-GM-5 / F680: PPPoE, Wi-Fi, superadmin."},
 ]
 LANG_EXCLUDE = {"HTML", "CSS", "Batchfile", "Inno Setup", "NSIS"}
 
