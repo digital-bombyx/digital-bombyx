@@ -31,16 +31,16 @@ ABOUT = [
 # "source" is where stars come from (owner/repo); "role" adds a tag on the card
 # Cards go left to right, two per row, in this order
 PROJECTS = [
-    {"name": "digital-bypass", "lang": "Rust",
-     "desc": "Censorship-bypass multitool for Windows: zapret2, proxy, Xray, Tor, MCP."},
     {"name": "smoky", "lang": "Rust",
      "desc": "Open-source on-demand antivirus for Windows: YARA, ClamAV, IR triage, Sigma, MITRE."},
+    {"name": "digital-bypass", "lang": "Rust",
+     "desc": "Censorship-bypass multitool for Windows: zapret2, proxy, Xray, Tor, MCP."},
     {"name": "Argus", "source": "Ray-lea/Argus", "role": "contributor", "lang": "Rust",
      "desc": "Fast, modern task manager for Windows, built with Rust and GPUI."},
-    {"name": "OYO", "lang": "JavaScript",
-     "desc": "Performance-focused YouTube userscript: less clutter, less CPU, full control."},
     {"name": "tailbone", "lang": "JavaScript",
      "desc": "JavaScript deobfuscator CLI: string arrays, webpack unpacking, LLM renaming."},
+    {"name": "OYO", "lang": "JavaScript",
+     "desc": "Performance-focused YouTube userscript: less clutter, less CPU, full control."},
     {"name": "outzoom", "lang": "TypeScript",
      "desc": "Zoom and drag images, videos, SVG and canvas with Shift + scroll. Firefox & Chrome."},
 ]
