@@ -37,12 +37,16 @@ PROJECTS = [
      "desc": "Censorship-bypass multitool for Windows: zapret2, proxy, Xray, Tor, MCP."},
     {"name": "Argus", "source": "Ray-lea/Argus", "role": "contributor", "lang": "Rust",
      "desc": "Fast, modern task manager for Windows, built with Rust and GPUI."},
-    {"name": "tailbone", "lang": "JavaScript",
-     "desc": "JavaScript deobfuscator CLI: string arrays, webpack unpacking, LLM renaming."},
-    {"name": "OYO", "lang": "JavaScript",
-     "desc": "Performance-focused YouTube userscript: less clutter, less CPU, full control."},
     {"name": "bbrust", "lang": "Rust",
      "desc": "Fast, lightweight Windows cleaner: a Rust rewrite of BleachBit."},
+    {"name": "OYO", "lang": "JavaScript",
+     "desc": "Performance-focused YouTube userscript: less clutter, less CPU, full control."},
+    {"name": "Kakadub", "lang": "TypeScript",
+     "desc": "Private voice-over translation for YouTube. Runs in the browser, no cloud."},
+    {"name": "tailbone", "lang": "JavaScript",
+     "desc": "JavaScript deobfuscator CLI: string arrays, webpack unpacking, LLM renaming."},
+    {"name": "outzoom", "lang": "TypeScript",
+     "desc": "Zoom and drag images, videos, SVG and canvas on any page with Shift + scroll."},
 ]
 LANG_EXCLUDE = {"HTML", "CSS", "Batchfile", "Inno Setup", "NSIS"}
 
@@ -141,7 +145,7 @@ def demo():
         "langs": {"Python": 420000, "Rust": 310000, "PowerShell": 150000, "C++": 90000,
                   "TypeScript": 60000, "Svelte": 40000, "JavaScript": 20000},
         "days": days,
-        "projects": [{"stargazerCount": s} for s in (7, 0, 8500, 13, 2, 1)],
+        "projects": [{"stargazerCount": s} for s in (7, 0, 8500, 1, 2, 3, 13, 4)],
     }
 
 
